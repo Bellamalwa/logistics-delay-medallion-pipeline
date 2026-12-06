@@ -1,0 +1,12 @@
+# Ignore the generated Spark warehouse
+spark-warehouse/
+
+# Ignore the generated data folders 
+data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Mac system files
+.DS_Store

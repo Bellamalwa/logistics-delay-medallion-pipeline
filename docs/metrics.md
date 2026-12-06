@@ -1,0 +1,1 @@
+delay_rate_pct — percentage of shipments where logistics_delay = true, grouped by traffic status. Grain: one row per traffic status. Cannot be used to infer causation; the dataset is synthetic and reason is uncorrelated with delay.
