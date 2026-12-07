@@ -1,0 +1,17 @@
+# Ignore Git history
+.git/
+.gitignore
+
+# Ignore local generated data 
+data/01_bronze/
+data/02_silver/
+data/03_gold/
+spark-warehouse/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore local Mac files
+.DS_Store
