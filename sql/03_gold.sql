@@ -6,7 +6,7 @@
 -- =====================================================================
 CREATE OR REPLACE TABLE gold_delay_by_reason 
 USING DELTA 
-LOCATION 'data/gold/gold_delay_by_reason'
+LOCATION 'data/03_gold/gold_delay_by_reason'
 AS
   SELECT
     logistics_delay_reason_clean,
@@ -27,7 +27,7 @@ ORDER BY total_delay_occurrences DESC;
 -- =====================================================================
 CREATE OR REPLACE TABLE gold_traffic_wait_times
 USING DELTA
-LOCATION 'data/gold/gold_traffic_wait_times'
+LOCATION 'data/03_gold/gold_traffic_wait_times'
 AS
   SELECT
     traffic_status,
@@ -46,7 +46,7 @@ ORDER BY avg_waiting_time_minutes DESC;
 -- =====================================================================
 CREATE OR REPLACE TABLE gold_weather_mechanical_impact
 USING DELTA
-LOCATION 'data/gold/gold_weather_mechanical_impact'
+LOCATION 'data/03_gold/gold_weather_mechanical_impact'
 AS
   SELECT
     is_hot,
@@ -66,7 +66,7 @@ GROUP BY is_hot, logistics_delay_reason_clean;
 -- =====================================================================
 CREATE OR REPLACE TABLE gold_inventory_crisis_alerts
 USING DELTA
-LOCATION 'data/gold/gold_inventory_crisis_alerts'
+LOCATION 'data/03_gold/gold_inventory_crisis_alerts'
 AS
   SELECT
     asset_id,
